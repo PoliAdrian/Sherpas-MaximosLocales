@@ -2,6 +2,25 @@
 
 > **Convertimos el miedo financiero en calma, claridad y decisiones en frío — sin inventar ni un solo dato.**
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B%20stdlib-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3 stdlib" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero-10B981?style=for-the-badge" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/Tests-160%20passing-2563EB?style=for-the-badge" alt="Tests Passing" />
+  <img src="https://img.shields.io/badge/License-MIT-111827?style=for-the-badge" alt="MIT License" />
+</p>
+
+---
+
+## Demo general (80s)
+
+> Recorrido completo en español por los 4 pilares de la aplicación: **Evaluación de miedos (Fase 1A)**, **Basecamp en montaña *Sumi-e* (Salud, Mochila, Rama Roja por edad real y *Rewind*)**, **Cordada Asimétrica en pareja (voto ciego A/B y Pacto)** y **Día a Día (0–30) + La Radio del Sherpa + *Advisor Brief***.
+
+[![Ver vídeo demo de Sherpa Basecamp](docs/assets/demo-poster.jpg)](docs/assets/sherpa-basecamp-demo.mp4)
+
+> 🎬 **Vídeo completo (1080p MP4):** [`docs/assets/sherpa-basecamp-demo.mp4`](docs/assets/sherpa-basecamp-demo.mp4)
+
+---
+
 **Sherpa Basecamp** transforma los informes financieros estáticos en una experiencia interactiva guiada sobre los datos reales de cada hogar (conectados al **MCP oficial de Sherpas** con respaldo determinista local y **0 cifras inventadas**).
 
 ---
@@ -46,7 +65,7 @@ Cada pantalla y mecánica de **Sherpa Basecamp** está diseñada deliberadamente
    - El miedo `#1` reordena automáticamente el punto de partida de la montaña (`backend/timeline_engine.py`).
 
 2. **Cordada Asimétrica multi-dispositivo (solo parejas):**
-   - Crea una sala compartida (`/api/rooms`) con enlace para que Persona A y Persona B respondan desde dispositivos separados.
+   - Crea una sala compartida (`/api/rooms`) con enlace para que Persona A y Persona B respondan desde dispositivos separados (o en turnos privados en el mismo dispositivo).
    - Si ambos eligen rutas distintas en un campamento, aparecen dos exploradores (`#climberMarkerA` / `#climberMarkerB`) que animan simultáneamente la bifurcación (`couple-split`) hasta reunir la cordada o rebobinar.
 
 3. **Basecamp — La Montaña *Sumi-e*:**
@@ -80,6 +99,8 @@ Cada pantalla y mecánica de **Sherpa Basecamp** está diseñada deliberadamente
 
 ```text
 Sherpas-MaximosLocales/
+├── api/
+│   └── index.py                # Adaptador serverless para despliegue en Vercel
 ├── backend/
 │   ├── server.py               # Servidor HTTP unificado (stdlib ThreadingHTTPServer, CORS *, estáticos + API)
 │   ├── mcp_client.py           # Cliente MCP Sherpas (list_cases / get_case) con fallback local/seed
@@ -103,7 +124,9 @@ Sherpas-MaximosLocales/
 │   └── assets/                 # Arte sumi-e de montaña y 4 biomas
 ├── n8n/                        # Flujo n8n listo para importar (sherpas-telegram-radio.workflow.json) y tests
 ├── tests/                      # Suite completa unittest (backend, MCP, servidor, E2E, Telegram/n8n y Día a Día)
-└── docs/                       # Biblia del proyecto, guía de demo, API IA, Telegram/n8n y estado final
+├── docs/                       # Documentación funcional, técnica, guion de demo y assets multimedia
+├── vercel.json                 # Configuración de despliegue estático + API en Vercel
+└── LICENSE                     # Licencia MIT
 ```
 
 ---
@@ -167,9 +190,19 @@ node --test n8n/test_code_nodes.mjs
 ## 9. Documentación adicional
 
 - [`docs/BIBLIA_FINAL_V1.md`](docs/BIBLIA_FINAL_V1.md) — Especificación completa de producto, casos y sesgos psicológicos.
-- [`docs/ESTADO_PROYECTO_FINAL.md`](docs/ESTADO_PROYECTO_FINAL.md) — Estado integral del sistema y mapa de módulos/PRs.
 - [`docs/CAPACIDADES_BACKEND.md`](docs/CAPACIDADES_BACKEND.md) — Detalle de capacidades del backend unificado.
+- [`docs/SPEC_UI_SALUD_Y_MOCHILA.md`](docs/SPEC_UI_SALUD_Y_MOCHILA.md) — Especificación de interfaz para Salud (5 pilares) y Tu mochila.
 - [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md) — Guion cronometrado de demo de 3 minutos para jueces.
 - [`docs/TELEGRAM_N8N.md`](docs/TELEGRAM_N8N.md) — Configuración de alertas automáticas por Telegram vía n8n.
 - [`docs/GUIA_API_IA_SHERPAS.md`](docs/GUIA_API_IA_SHERPAS.md) — Guía de acceso al MCP y AI Proxy de Sherpas.
-- [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md) — Sistema multi-agente y coordinación entre máquinas usado durante el desarrollo.
+
+---
+
+## 10. Equipo y créditos
+
+Desarrollado por el equipo **Máximos Locales** para el **Hackathon Sherpas**:
+- **Gabriel Borrás** ([`@Gabriel-Borras`](https://github.com/Gabriel-Borras))
+- **Adrián Sabater** ([`@PoliAdrian`](https://github.com/PoliAdrian))
+- **Juanxo** ([`@juanxo0`](https://github.com/juanxo0))
+
+Licencia [MIT](LICENSE).
