@@ -11,11 +11,11 @@
 
 ---
 
-## Demo general (80s)
+## Demo
 
-> Recorrido completo en español por los 4 pilares de la aplicación: **Evaluación de miedos (Fase 1A)**, **Basecamp en montaña *Sumi-e* (Salud, Mochila, Rama Roja por edad real y *Rewind*)**, **Cordada Asimétrica en pareja (voto ciego A/B y Pacto)** y **Día a Día (0–30) + La Radio del Sherpa + *Advisor Brief***.
+> Recorrido visual directo por **Sherpa Basecamp**: ascenso por la montaña *Sumi-e* y sus 4 biomas, **rama roja por edad real + *Rewind***, y alerta en frío de **La Radio del Sherpa (`@SherpasRadioBot` en Telegram)** ante una caída de mercado con los datos históricos reales de la cartera.
 
-https://github.com/user-attachments/assets/7dad400f-9f24-4a93-b4d8-0432bc17266e
+https://github.com/user-attachments/assets/a0857d84-2930-4e81-a954-fe398b23c1f8
 
 ---
 
