@@ -15,7 +15,7 @@
 
 > Recorrido visual directo por **Sherpa Basecamp**: ascenso por la montaña *Sumi-e* y sus 4 biomas, **rama roja por edad real + *Rewind***, y alerta en frío de **La Radio del Sherpa (`@SherpasRadioBot` en Telegram)** ante una caída de mercado con los datos históricos reales de la cartera.
 
-https://github.com/user-attachments/assets/a0857d84-2930-4e81-a954-fe398b23c1f8
+https://github.com/user-attachments/assets/06a07303-ac41-41c1-83cc-18f402f7a060
 
 ---
 
