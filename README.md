@@ -15,9 +15,7 @@
 
 > Recorrido completo en español por los 4 pilares de la aplicación: **Evaluación de miedos (Fase 1A)**, **Basecamp en montaña *Sumi-e* (Salud, Mochila, Rama Roja por edad real y *Rewind*)**, **Cordada Asimétrica en pareja (voto ciego A/B y Pacto)** y **Día a Día (0–30) + La Radio del Sherpa + *Advisor Brief***.
 
-[![Ver vídeo demo de Sherpa Basecamp](docs/assets/demo-poster.jpg)](docs/assets/sherpa-basecamp-demo.mp4)
-
-> 🎬 **Vídeo completo (1080p MP4):** [`docs/assets/sherpa-basecamp-demo.mp4`](docs/assets/sherpa-basecamp-demo.mp4)
+https://github.com/user-attachments/assets/7dad400f-9f24-4a93-b4d8-0432bc17266e
 
 ---
 
